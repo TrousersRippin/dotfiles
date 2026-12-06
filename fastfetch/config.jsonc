@@ -71,7 +71,7 @@
         {
             "type": "cpu",
             "key": "║{##BF616A}│ {icon}  CPU       │{$4}│{#keys}║{$2}",
-            "format": "{name} ({cores-physical})"
+            "format": "{name} ({cores-physical}C/{cores-logical}T)"
         },
         {
             "type": "gpu",
