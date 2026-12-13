@@ -1,3 +1,4 @@
+cask "syntax-highlight"
 brew "awscli"
 brew "bash"
 brew "coreutils"
